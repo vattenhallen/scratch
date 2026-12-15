@@ -1,6 +1,6 @@
 Som en del av Region Skånes STEM-satsning har ett nytt undervisningsmaterial utvecklats som knyter ihop matematik och programmering för grundskolans årskurs 4–6.
 
-Materialet har tagits fram genom ett samarbete mellan forskare vid Lunds universitet och pedagoger vid Vattenhallen Science Center. Främst har materialet tagits fram av Niklas Fors och Rolf Niemann, men även studenten Fredrik Mogensson har hjälpt till. Arbetet sker inom ramen för initiativet STEM-UP, i samverkan med utvalda kommuner, skolor och verksamma lärare för att säkerställa att innehållet är anpassat efter skolans styrdokument och undervisningsmiljö. Tack till inblandande mellanstadielärare som vi har fått mycket återkoppling från!
+Materialet har tagits fram genom ett samarbete mellan forskare vid Lunds universitet och pedagoger vid Vattenhallen Science Center. Främst har materialet tagits fram av Niklas Fors och Rolf Niemann, men även studenten Fredrik Mogensson har hjälpt till. Arbetet har skett inom ramen för initiativet STEM-UP, i samverkan med utvalda kommuner, skolor och verksamma lärare för att säkerställa att innehållet är anpassat efter skolans styrdokument och undervisningsmiljö. Tack till alla inblandande lärare som vi har fått mycket återkoppling från!
 
 ## Pedagogiskt innehåll och syfte
 Materialet är uppbyggt kring följande delar:
