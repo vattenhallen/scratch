@@ -1,6 +1,6 @@
 Som en del av Region Skånes STEM-satsning har ett nytt undervisningsmaterial utvecklats som knyter ihop matematik och programmering för grundskolans årskurs 4–6.
 
-Materialet har tagits fram genom ett samarbete mellan forskare vid Lunds universitet och pedagoger vid Vattenhallen Science Center. Arbetet sker inom ramen för initiativet STEM-UP, i samverkan med utvalda kommuner, skolor och verksamma lärare för att säkerställa att innehållet är anpassat efter skolans styrdokument och undervisningsmiljö.
+Materialet har tagits fram genom ett samarbete mellan forskare vid Lunds universitet och pedagoger vid Vattenhallen Science Center. Främst har materialet tagits fram av Niklas Fors och Rolf Niemann, men även studenten Fredrik Mogensson har hjälpt till. Arbetet sker inom ramen för initiativet STEM-UP, i samverkan med utvalda kommuner, skolor och verksamma lärare för att säkerställa att innehållet är anpassat efter skolans styrdokument och undervisningsmiljö. Tack till inblandande mellanstadielärare som vi har fått mycket återkoppling från!
 
 ## Pedagogiskt innehåll och syfte
 Materialet är uppbyggt kring följande delar:
@@ -18,3 +18,7 @@ Materialet har inspirerats av Björn Regnells arbete med att lära barn att prog
 - **Modul 3: Scratch, Introduktion.** Introduktion till Scratch och att rita enkla geometriska figurer med hjälp av programmering, med instruktioner i sekvens. [Ladda ner modul 3](files/module3.pdf) (pdf)
 - **Modul 4: Scratch, Repetition.** Vi fördjupar kunskapen i Scratch genom att lära sig repetitionsbegreppet i programmering och rita månghörningar. [Ladda ner modul 4](files/module4.pdf) (pdf)
 - **Modul 5: Scratch, Alternativ, Slumptal.** Fördjupning inom begreppet indata, utdata, alternativ, slumpdata, variabler. [Ladda ner modul 5](files/module5.pdf) (pdf)
+
+## Kontakt
+
+Rolf Niemann, [rolf.niemann@vattenhallen.lu.se](mailto: rolf.niemann@vattenhallen.lu.se)
